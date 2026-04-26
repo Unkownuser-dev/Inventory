@@ -217,6 +217,18 @@
   }
   .form-control:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-glow); }
   textarea.form-control { resize: vertical; min-height: 90px; }
+  select.form-control {
+    background-color: rgba(255,255,255,0.04);
+    color: var(--text);
+  }
+  select.form-control option {
+    background-color: #1a1f2b;
+    color: var(--text);
+  }
+  select.form-control option:checked {
+    background-color: var(--accent);
+    color: #fff;
+  }
 
   /* ── ALERT ── */
   .alert {
